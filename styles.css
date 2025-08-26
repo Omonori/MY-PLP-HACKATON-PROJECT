@@ -1,0 +1,102 @@
+body {background-color: #E9E3DF;
+
+}
+nav {
+    background-color: rgb(241, 240, 238);
+    position: fixed;
+    height: 100px;
+    width: 100%;
+    z-index: 1000;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav ul li a {
+   display: block; 
+   color: black;
+   text-align: center;
+   text-decoration: none;
+   padding: 40px 40px ;
+   font-size: 18px;
+}
+.bigname {
+    font-size: 40px;
+    padding-top: 15px;
+    padding-right: 80px;
+}
+nav ul li a:hover {
+  color: rgb(31, 143, 31);
+}
+.link {
+    height: 30px;
+    border: 0px;
+    position: relative;
+    left: 70px;
+    
+}
+
+.firstdiv {
+    height: 700px;
+    background-color: #fefefc;
+    display: flex;
+    padding-top: 100px;
+
+}
+
+
+.firstdiv myface {
+    position: relative;
+    left: 280px;
+    bottom: 300px;
+    height: 650px;
+    padding-top: 100px;
+
+}
+
+footer {
+    text-align: center;
+    padding-top: 10px;
+    height: 200px;
+    margin: 0px;
+}
+footer ul {
+    text-align: center;
+    list-style-type: none;
+}
+.socials {
+   display: flex; 
+   justify-content: center;
+}
+.myname {
+    position: relative;
+    top: 250px;
+    left: 250px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+}
+.who {
+    position: relative;
+    top: 320px;
+    right: 20px;
+    font-weight: bold;
+}
+footer p {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.sectiontitle {
+  font-size: 2em;
+  font-weight: bold;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  margin: 40px auto;
+}
